@@ -102,7 +102,7 @@ try {
     $stmt->execute([$logId]);
     $log = $stmt->fetch(PDO::FETCH_ASSOC);
     
-    echo json_encode(['status' => 'Success', 'message' => $log['tag_name'] ." logged ". $type ." in ". $_POST['device_id'], 'access' => $type]);
+    echo json_encode(['status' => 'Success', 'message' => $log['tag_name'] ." logged ". $type ." in ". $_POST['device_id'], 'access' => $type, 'data' => $log]);
     
 } catch (PDOException $e) {
     http_response_code(500);
