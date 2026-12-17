@@ -6,7 +6,7 @@
 #pragma once
 
 // DEVICE ACCESS POINT
-#define DEVICE_SSID = "IC-RFID-0001"; // Hardcoded for each mcu
+#define DEVICE_SSID = "IC-RFID-0002"; // Hardcoded for each mcu
 #define DEVICE_PASS = "moICRFID21";
 
 // OLED configuration

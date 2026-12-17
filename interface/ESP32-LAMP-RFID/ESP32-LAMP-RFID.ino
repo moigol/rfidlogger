@@ -14,7 +14,7 @@
 #include <rfidPreferences.h>
 
 // Set your own ESP32 Wi-Fi credentials
-const char* wssid = "IC-RFID-0001"; // Hardcoded for each mcu
+const char* wssid = "IC-RFID-0002"; // Hardcoded for each mcu
 const char* wpassword = "moICRFID21"; 
 
 // Set web server port to 80
